@@ -1,0 +1,14 @@
+{
+  "author_id": "https://openalex.org/A5030425945",
+  "orcid": "https://orcid.org/0000-0003-2458-4904",
+  "total_works": 104,
+  "counts_by_category": {
+    "peer_reviewed": 60,
+    "preprints": 8,
+    "datasets": 28,
+    "code_releases": 4,
+    "other": 4
+  },
+  "updated_at": "2026-12-22T15:51:20Z",
+  "last_checked_at": "2026-12-22T15:55:27Z"
+}

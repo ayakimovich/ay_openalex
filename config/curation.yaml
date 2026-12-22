@@ -1,0 +1,36 @@
+# Configuration for automated OpenAlex publication sync
+
+author:
+  openalex_id: A5030425945
+  orcid: "0000-0003-2458-4904"
+  # Set to true to also query works by ORCID in addition to openalex_id
+  include_orcid: false
+
+# Output directory for OpenAlex-formatted category JSON files
+output_dir: data
+
+# Category definitions (each produces <output_dir>/<category>.json)
+categories:
+  - peer_reviewed
+  - preprints
+  - datasets
+  - code_releases
+  - other
+
+# Optional: DOIs to fetch directly from OpenAlex if not yet linked to your author ID
+# Example:
+#   - "10.1038/s41597-024-00000-0"
+extra_dois: []
+
+# Optional: OpenAlex work IDs (e.g., W1234567890) to exclude (misattributions or duplicates)
+exclude_ids:
+  - W4213244981  # Duplicate Springer edition of W3190849904 (Artificial Intelligence in Infection Biology)
+  - W7214410420  # Archive ouverte UNIGE repository copy of W2990810143
+  - W4292720261  # HAL repository copy of W1516970347
+
+# Optional: Force specific OpenAlex work IDs into a category
+# Allowed values: peer_reviewed, preprints, datasets, code_releases, other
+category_overrides:
+  W2953488168: peer_reviewed  # mSphere of Influence editorial
+  W3215936301: peer_reviewed  # Frontiers in Molecular Biosciences editorial
+  W2584710816: peer_reviewed  # Journal of Comparative Pathology article

@@ -1,0 +1,3599 @@
+{
+  "meta": {
+    "count": 4,
+    "category": "other",
+    "author_id": "https://openalex.org/A5030425945",
+    "orcid": "https://orcid.org/0000-0003-2458-4904",
+    "updated_at": "2026-12-22T15:51:20Z"
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W7225565822",
+      "doi": "https://doi.org/10.1016/s0167-8140(26)03967-8",
+      "title": "Unsupervised clustering of histopathological images from xenograft tumors links keratin to radiosensitivity of head and neck squamous cell carcinoma",
+      "display_name": "Unsupervised clustering of histopathological images from xenograft tumors links keratin to radiosensitivity of head and neck squamous cell carcinoma",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W7225565822",
+        "doi": "https://doi.org/10.1016/s0167-8140(26)03967-8"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s0167-8140(26)03967-8",
+        "doi": "https://doi.org/10.1016/s0167-8140(26)03967-8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s0167-8140(26)03967-8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S144507673",
+          "display_name": "Radiotherapy and Oncology",
+          "issn_l": "0167-8140",
+          "issn": [
+            "0167-8140",
+            "1879-0887"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Radiotherapy and Oncology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7225565822"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-abstract",
+      "is_traditional": false,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5106870821",
+            "display_name": "Cylia Ouadah",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cylia Ouadah",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085013153",
+            "display_name": "Alex Zwanenburg",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0342-9545",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0342-9545"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alex Zwanenburg",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5023144450",
+            "display_name": "Safayat Mahmud Khan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9225-1717",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9225-1717"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Safayat M. Khan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036454097",
+            "display_name": "Carina Wenzel",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5869-6934",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5869-6934"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Carina Wenzel",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089982965",
+            "display_name": "Lydia Koi",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-9187-7394",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-9187-7394"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lydia Koi",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030425945",
+            "display_name": "Artur Yakimovich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2458-4904",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2458-4904"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Artur Yakimovich",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5161280674",
+            "display_name": "Annett Linge",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Annett Linge",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083101824",
+            "display_name": "Michael A. Baumann",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9340-974X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9340-974X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Baumann",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065644285",
+            "display_name": "María José Besso",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8233-233X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8233-233X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Maria J. Besso",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039276843",
+            "display_name": "Ina Kurth",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9261-5165",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9261-5165"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ina Kurth",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036004938",
+            "display_name": "Antje Dietrich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9783-1104",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9783-1104"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Antje Dietrich",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028492548",
+            "display_name": "Mechthild Krause",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1776-9556",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1776-9556"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mechthild Krause",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061093685",
+            "display_name": "Steffen Löck",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7017-3738",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7017-3738"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Steffen Löck",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5081502356",
+            "display_name": "Soňa Michlíková",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1658-4632",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1658-4632"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Soňa Michlíková",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 4510,
+        "currency": "USD",
+        "value_usd": 4510
+      },
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "218",
+        "issue": null,
+        "first_page": "S2597",
+        "last_page": "S2597"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12422",
+        "display_name": "Radiomics and Machine Learning in Medical Imaging",
+        "score": 0.5464000105857849,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2741",
+          "display_name": "Radiology, Nuclear Medicine and Imaging"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12422",
+          "display_name": "Radiomics and Machine Learning in Medical Imaging",
+          "score": 0.5464000105857849,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2741",
+            "display_name": "Radiology, Nuclear Medicine and Imaging"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10307",
+          "display_name": "Head and Neck Cancer Studies",
+          "score": 0.24770000576972961,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2733",
+            "display_name": "Otorhinolaryngology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10862",
+          "display_name": "AI in cancer detection",
+          "score": 0.1679999977350235,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/head-and-neck-squamous-cell-carcinoma",
+          "display_name": "head and neck squamous cell carcinoma",
+          "score": 0.9490000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/keratin",
+          "display_name": "keratin",
+          "score": 0.722000002861023
+        },
+        {
+          "id": "https://openalex.org/keywords/radiosensitivity",
+          "display_name": "radiosensitivity",
+          "score": 0.9860000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/tumor-xenografts",
+          "display_name": "tumor xenografts",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/histopathological-images",
+          "display_name": "histopathological images",
+          "score": 0.8840000033378601
+        },
+        {
+          "id": "https://openalex.org/keywords/unsupervised-clustering",
+          "display_name": "unsupervised clustering",
+          "score": 0.9800000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/tumor-heterogeneity",
+          "display_name": "tumor heterogeneity",
+          "score": 0.5239999890327454
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C206684579",
+          "wikidata": "https://www.wikidata.org/wiki/Q4387689",
+          "display_name": "Radiosensitivity",
+          "level": 3,
+          "score": 0.7459999918937683
+        },
+        {
+          "id": "https://openalex.org/C81241287",
+          "wikidata": "https://www.wikidata.org/wiki/Q189474",
+          "display_name": "Keratin",
+          "level": 2,
+          "score": 0.6662999987602234
+        },
+        {
+          "id": "https://openalex.org/C2776833033",
+          "wikidata": "https://www.wikidata.org/wiki/Q1783924",
+          "display_name": "Head and neck squamous-cell carcinoma",
+          "level": 4,
+          "score": 0.6258999705314636
+        },
+        {
+          "id": "https://openalex.org/C71924100",
+          "wikidata": "https://www.wikidata.org/wiki/Q11190",
+          "display_name": "Medicine",
+          "level": 0,
+          "score": 0.6223999857902527
+        },
+        {
+          "id": "https://openalex.org/C3018411727",
+          "wikidata": "https://www.wikidata.org/wiki/Q3867488",
+          "display_name": "Head and neck",
+          "level": 2,
+          "score": 0.5493000149726868
+        },
+        {
+          "id": "https://openalex.org/C3019992690",
+          "wikidata": "https://www.wikidata.org/wiki/Q92767510",
+          "display_name": "Basal cell",
+          "level": 2,
+          "score": 0.5471000075340271
+        },
+        {
+          "id": "https://openalex.org/C73555534",
+          "wikidata": "https://www.wikidata.org/wiki/Q622825",
+          "display_name": "Cluster analysis",
+          "level": 2,
+          "score": 0.5037999749183655
+        },
+        {
+          "id": "https://openalex.org/C142724271",
+          "wikidata": "https://www.wikidata.org/wiki/Q7208",
+          "display_name": "Pathology",
+          "level": 1,
+          "score": 0.47920000553131104
+        },
+        {
+          "id": "https://openalex.org/C502942594",
+          "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+          "display_name": "Cancer research",
+          "level": 1,
+          "score": 0.41359999775886536
+        },
+        {
+          "id": "https://openalex.org/C143998085",
+          "wikidata": "https://www.wikidata.org/wiki/Q162555",
+          "display_name": "Oncology",
+          "level": 1,
+          "score": 0.399399995803833
+        },
+        {
+          "id": "https://openalex.org/C1491633281",
+          "wikidata": "https://www.wikidata.org/wiki/Q7868",
+          "display_name": "Cell",
+          "level": 2,
+          "score": 0.3427000045776367
+        },
+        {
+          "id": "https://openalex.org/C126322002",
+          "wikidata": "https://www.wikidata.org/wiki/Q11180",
+          "display_name": "Internal medicine",
+          "level": 1,
+          "score": 0.31790000200271606
+        },
+        {
+          "id": "https://openalex.org/C2776530083",
+          "wikidata": "https://www.wikidata.org/wiki/Q1783924",
+          "display_name": "Head and neck cancer",
+          "level": 3,
+          "score": 0.3027999997138977
+        },
+        {
+          "id": "https://openalex.org/C2994460389",
+          "wikidata": "https://www.wikidata.org/wiki/Q681817",
+          "display_name": "Epidermoid carcinoma",
+          "level": 3,
+          "score": 0.29409998655319214
+        },
+        {
+          "id": "https://openalex.org/C2777546739",
+          "wikidata": "https://www.wikidata.org/wiki/Q33525",
+          "display_name": "Carcinoma",
+          "level": 2,
+          "score": 0.29120001196861267
+        },
+        {
+          "id": "https://openalex.org/C509974204",
+          "wikidata": "https://www.wikidata.org/wiki/Q180507",
+          "display_name": "Radiation therapy",
+          "level": 2,
+          "score": 0.29109999537467957
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s0167-8140(26)03967-8",
+          "doi": "https://doi.org/10.1016/s0167-8140(26)03967-8",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s0167-8140(26)03967-8",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S144507673",
+            "display_name": "Radiotherapy and Oncology",
+            "issn_l": "0167-8140",
+            "issn": [
+              "0167-8140",
+              "1879-0887"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "doyens",
+              "jufo-1",
+              "ki-jl-1",
+              "medline",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw",
+              "xinrui-top"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Radiotherapy and Oncology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3",
+          "score": 0.6240000128746033
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4402036843",
+        "https://openalex.org/W4385194601",
+        "https://openalex.org/W2591912428",
+        "https://openalex.org/W4410547835",
+        "https://openalex.org/W2608175134",
+        "https://openalex.org/W6908530451",
+        "https://openalex.org/W2418405552",
+        "https://openalex.org/W4410559679",
+        "https://openalex.org/W4281633763",
+        "https://openalex.org/W3159329767"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7225565822",
+      "counts_by_year": [],
+      "updated_date": "2026-12-18T07:30:05.520858",
+      "created_date": "2026-11-09T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4389476085",
+      "doi": "https://doi.org/10.2196/55010",
+      "title": "Figure Correction: Using Social Media to Help Understand Patient-Reported Health Outcomes of Post–COVID-19 Condition: Natural Language Processing Approach",
+      "display_name": "Figure Correction: Using Social Media to Help Understand Patient-Reported Health Outcomes of Post–COVID-19 Condition: Natural Language Processing Approach",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-12-08",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4389476085",
+        "doi": "https://doi.org/10.2196/55010",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/38064711",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10746960"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.2196/55010",
+        "doi": "https://doi.org/10.2196/55010",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2196/55010",
+        "pdf_url": "https://www.jmir.org/2023/1/e55010/PDF",
+        "source": {
+          "id": "https://openalex.org/S17147534",
+          "display_name": "Journal of Medical Internet Research",
+          "issn_l": "1438-8871",
+          "issn": [
+            "1438-8871",
+            "1439-4456"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "canadian-journals",
+            "cwts-core",
+            "doaj",
+            "dongbi-b",
+            "doyens",
+            "fnege-4",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "oarl",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320608",
+          "host_organization_name": "JMIR Publications",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320608"
+          ],
+          "host_organization_lineage_names": [
+            "JMIR Publications"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Medical Internet Research",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4389476085"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "erratum",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj",
+        "pubmed"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://www.jmir.org/2023/1/e55010/PDF",
+        "any_repository_has_fulltext": true
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5061175035",
+            "display_name": "Elham Dolatabadi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2236-2611",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2236-2611"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I192455969",
+              "display_name": "York University",
+              "ror": "https://ror.org/05fq50484",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I192455969"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210127509",
+              "display_name": "Vector Institute",
+              "ror": "https://ror.org/03kqdja62",
+              "country_code": "CA",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Elham Dolatabadi",
+          "raw_affiliation_strings": [
+            "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+            "Faculty of Health, School of Health Policy and Management, York University, Toronto, ON, Canada",
+            "Vector Institute, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2236-2611",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Faculty of Health, School of Health Policy and Management, York University, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I192455969"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Vector Institute, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059305983",
+            "display_name": "Diana Moyano",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-9865-2232",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-9865-2232"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210127509",
+              "display_name": "Vector Institute",
+              "ror": "https://ror.org/03kqdja62",
+              "country_code": "CA",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Diana Moyano",
+          "raw_affiliation_strings": [
+            "Vector Institute, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0007-9865-2232",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Vector Institute, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5040812312",
+            "display_name": "Michael Bales",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-5604-2257",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-5604-2257"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210089084",
+              "display_name": "Roche (Canada)",
+              "ror": "https://ror.org/006hrz834",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719",
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Bales",
+          "raw_affiliation_strings": [
+            "Hoffmann-La Roche Ltd, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0008-5604-2257",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Hoffmann-La Roche Ltd, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5047727230",
+            "display_name": "Sofija S. Spasojevic",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8111-4197",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8111-4197"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210089084",
+              "display_name": "Roche (Canada)",
+              "ror": "https://ror.org/006hrz834",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719",
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sofija Spasojevic",
+          "raw_affiliation_strings": [
+            "Hoffmann-La Roche Ltd, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8111-4197",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Hoffmann-La Roche Ltd, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5006888456",
+            "display_name": "Rohan V Bhambhoria",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2597-670X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2597-670X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204722609",
+              "display_name": "Queen's University",
+              "ror": "https://ror.org/02y72wh86",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204722609"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rohan Bhambhoria",
+          "raw_affiliation_strings": [
+            "Electrical and Computer Engineering, Queen's University, Kingston, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2597-670X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Electrical and Computer Engineering, Queen's University, Kingston, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I204722609"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055901163",
+            "display_name": "Junaid A. Bhatti",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9540-845X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9540-845X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Junaid Bhatti",
+          "raw_affiliation_strings": [
+            "Manulife, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9540-845X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Manulife, Toronto, ON, Canada",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000081413",
+            "display_name": "Shyamolima Debnath",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-5062-5651",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-5062-5651"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405289321",
+              "display_name": "Deloitte (Canada)",
+              "ror": "https://ror.org/01msb7d56",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shyamolima Debnath",
+          "raw_affiliation_strings": [
+            "Deloitte, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-5062-5651",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deloitte, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5049046981",
+            "display_name": "Nicholas Hoell",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-1151-4716",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-1151-4716"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405289321",
+              "display_name": "Deloitte (Canada)",
+              "ror": "https://ror.org/01msb7d56",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nicholas Hoell",
+          "raw_affiliation_strings": [
+            "Deloitte, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0008-1151-4716",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deloitte, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100354100",
+            "display_name": "Xin Li",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-1831-7459",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-1831-7459"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xin Li",
+          "raw_affiliation_strings": [
+            "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0008-1831-7459",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5040516348",
+            "display_name": "Celine Leng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9153-2958",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9153-2958"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210089084",
+              "display_name": "Roche (Canada)",
+              "ror": "https://ror.org/006hrz834",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719",
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Celine Leng",
+          "raw_affiliation_strings": [
+            "Hoffmann-La Roche Ltd, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9153-2958",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Hoffmann-La Roche Ltd, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5066392999",
+            "display_name": "Sasha Nanda",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-2182-1486",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-2182-1486"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405289321",
+              "display_name": "Deloitte (Canada)",
+              "ror": "https://ror.org/01msb7d56",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sasha Nanda",
+          "raw_affiliation_strings": [
+            "Deloitte, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-2182-1486",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deloitte, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054508526",
+            "display_name": "Jad Saab",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-3667-7645",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-3667-7645"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jad Saab",
+          "raw_affiliation_strings": [
+            "TELUS Health, Montreal, QC, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0007-3667-7645",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "TELUS Health, Montreal, QC, Canada",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5066222978",
+            "display_name": "Esmat Sahak",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-3952-7068",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-3952-7068"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Esmat Sahak",
+          "raw_affiliation_strings": [
+            "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0008-3952-7068",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022207505",
+            "display_name": "Fanny Sie",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-4944-2447",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-4944-2447"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210089084",
+              "display_name": "Roche (Canada)",
+              "ror": "https://ror.org/006hrz834",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719",
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fanny Sie",
+          "raw_affiliation_strings": [
+            "Hoffmann-La Roche Ltd, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0008-4944-2447",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Hoffmann-La Roche Ltd, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210089084"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5075547002",
+            "display_name": "Sara Uppal",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-9008-005X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-9008-005X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sara Uppal",
+          "raw_affiliation_strings": [
+            "TELUS Health, Montreal, QC, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-9008-005X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "TELUS Health, Montreal, QC, Canada",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062661267",
+            "display_name": "Nirma Khatri Vadlamudi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5513-7926",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5513-7926"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I141945490",
+              "display_name": "University of British Columbia",
+              "ror": "https://ror.org/03rmrcq20",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I141945490"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nirma Khatri Vadlamudi",
+          "raw_affiliation_strings": [
+            "Department of Pediatrics, Faculty of Medicine, University of British Columbia, Vancouver, BC, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5513-7926",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Pediatrics, Faculty of Medicine, University of British Columbia, Vancouver, BC, Canada",
+              "institution_ids": [
+                "https://openalex.org/I141945490"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003265350",
+            "display_name": "Antoaneta Vladimirova",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0000-5123-5158",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-5123-5158"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I129302853",
+              "display_name": "Roche (United States)",
+              "ror": "https://ror.org/011qkaj49",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719",
+                "https://openalex.org/I129302853"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Antoaneta Vladimirova",
+          "raw_affiliation_strings": [
+            "Roche Information Solutions, San Francisco, CA, United States"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0000-5123-5158",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Roche Information Solutions, San Francisco, CA, United States",
+              "institution_ids": [
+                "https://openalex.org/I129302853"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030425945",
+            "display_name": "Artur Yakimovich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2458-4904",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2458-4904"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I118019719",
+              "display_name": "F. Hoffmann-La Roche AG",
+              "ror": "https://ror.org/00by1q217",
+              "country_code": "CH",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I118019719"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Artur Yakimovich",
+          "raw_affiliation_strings": [
+            "Hoffmann-La Roche Ltd, Munich, Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2458-4904",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Hoffmann-La Roche Ltd, Munich, Germany",
+              "institution_ids": [
+                "https://openalex.org/I118019719"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101906440",
+            "display_name": "Xiaoxue Yang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-9059-9017",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-9059-9017"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405289321",
+              "display_name": "Deloitte (Canada)",
+              "ror": "https://ror.org/01msb7d56",
+              "country_code": "CA",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaoxue Yang",
+          "raw_affiliation_strings": [
+            "Deloitte, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0004-9059-9017",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deloitte, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4405289321"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026969522",
+            "display_name": "Sedef Akinli Koçak",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-6271-415X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-6271-415X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210127509",
+              "display_name": "Vector Institute",
+              "ror": "https://ror.org/03kqdja62",
+              "country_code": "CA",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sedef Akinli Kocak",
+          "raw_affiliation_strings": [
+            "Vector Institute, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-6271-415X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Vector Institute, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I4210127509"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5022037416",
+            "display_name": "Angela M. Cheung",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8332-0744",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8332-0744"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1325899441",
+              "display_name": "University Health Network",
+              "ror": "https://ror.org/042xt5161",
+              "country_code": "CA",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I1325899441"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I185261750",
+              "display_name": "University of Toronto",
+              "ror": "https://ror.org/03dbr7087",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185261750"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Angela M Cheung",
+          "raw_affiliation_strings": [
+            "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+            "University Health Network, Toronto, ON, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8332-0744",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medicine and Joint Department of Medical Imaging, University of Toronto, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I185261750"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University Health Network, Toronto, ON, Canada",
+              "institution_ids": [
+                "https://openalex.org/I1325899441"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 10,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5061175035"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I185261750",
+        "https://openalex.org/I192455969",
+        "https://openalex.org/I4210127509"
+      ],
+      "apc_list": {
+        "value": 2950,
+        "currency": "USD",
+        "value_usd": 2950
+      },
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": {
+        "min": 62,
+        "max": 67
+      },
+      "biblio": {
+        "volume": "25",
+        "issue": null,
+        "first_page": "e55010",
+        "last_page": "e55010"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T11368",
+        "display_name": "Long-Term Effects of COVID-19",
+        "score": 0.4867999851703644,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2728",
+          "display_name": "Clinical Neurology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11368",
+          "display_name": "Long-Term Effects of COVID-19",
+          "score": 0.4867999851703644,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2728",
+            "display_name": "Clinical Neurology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10664",
+          "display_name": "Sentiment Analysis and Opinion Mining",
+          "score": 0.1776999980211258,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12488",
+          "display_name": "Mental Health via Writing",
+          "score": 0.16869999468326569,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3207",
+            "display_name": "Social Psychology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/32",
+            "display_name": "Psychology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/long-covid",
+          "display_name": "long COVID",
+          "score": 0.9710000157356262
+        },
+        {
+          "id": "https://openalex.org/keywords/social-media",
+          "display_name": "social media",
+          "score": 0.9869999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/natural-language-processing",
+          "display_name": "natural language processing",
+          "score": 0.875
+        },
+        {
+          "id": "https://openalex.org/keywords/figure-correction",
+          "display_name": "figure correction",
+          "score": 0.6629999876022339
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C518677369",
+          "wikidata": "https://www.wikidata.org/wiki/Q202833",
+          "display_name": "Social media",
+          "level": 2,
+          "score": 0.6847870945930481
+        },
+        {
+          "id": "https://openalex.org/C3008058167",
+          "wikidata": "https://www.wikidata.org/wiki/Q84263196",
+          "display_name": "Coronavirus disease 2019 (COVID-19)",
+          "level": 4,
+          "score": 0.6813030242919922
+        },
+        {
+          "id": "https://openalex.org/C3006700255",
+          "wikidata": "https://www.wikidata.org/wiki/Q81068910",
+          "display_name": "2019-20 coronavirus outbreak",
+          "level": 3,
+          "score": 0.4714086055755615
+        },
+        {
+          "id": "https://openalex.org/C15744967",
+          "wikidata": "https://www.wikidata.org/wiki/Q9418",
+          "display_name": "Psychology",
+          "level": 0,
+          "score": 0.46049240231513977
+        },
+        {
+          "id": "https://openalex.org/C2776608160",
+          "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+          "display_name": "Natural (archaeology)",
+          "level": 2,
+          "score": 0.45332425832748413
+        },
+        {
+          "id": "https://openalex.org/C3007834351",
+          "wikidata": "https://www.wikidata.org/wiki/Q82069695",
+          "display_name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "level": 5,
+          "score": 0.4403125047683716
+        },
+        {
+          "id": "https://openalex.org/C89623803",
+          "wikidata": "https://www.wikidata.org/wiki/Q12184",
+          "display_name": "Pandemic",
+          "level": 5,
+          "score": 0.42317959666252136
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.3735296428203583
+        },
+        {
+          "id": "https://openalex.org/C108827166",
+          "wikidata": "https://www.wikidata.org/wiki/Q175975",
+          "display_name": "Internet privacy",
+          "level": 1,
+          "score": 0.322073757648468
+        },
+        {
+          "id": "https://openalex.org/C71924100",
+          "wikidata": "https://www.wikidata.org/wiki/Q11190",
+          "display_name": "Medicine",
+          "level": 0,
+          "score": 0.3204629421234131
+        },
+        {
+          "id": "https://openalex.org/C136764020",
+          "wikidata": "https://www.wikidata.org/wiki/Q466",
+          "display_name": "World Wide Web",
+          "level": 1,
+          "score": 0.2124972939491272
+        },
+        {
+          "id": "https://openalex.org/C95457728",
+          "wikidata": "https://www.wikidata.org/wiki/Q309",
+          "display_name": "History",
+          "level": 0,
+          "score": 0.17654043436050415
+        },
+        {
+          "id": "https://openalex.org/C159047783",
+          "wikidata": "https://www.wikidata.org/wiki/Q7215",
+          "display_name": "Virology",
+          "level": 1,
+          "score": 0.14707669615745544
+        },
+        {
+          "id": "https://openalex.org/C2779134260",
+          "wikidata": "https://www.wikidata.org/wiki/Q12136",
+          "display_name": "Disease",
+          "level": 2,
+          "score": 0.14222946763038635
+        },
+        {
+          "id": "https://openalex.org/C524204448",
+          "wikidata": "https://www.wikidata.org/wiki/Q788926",
+          "display_name": "Infectious disease (medical specialty)",
+          "level": 3,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C142724271",
+          "wikidata": "https://www.wikidata.org/wiki/Q7208",
+          "display_name": "Pathology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C116675565",
+          "wikidata": "https://www.wikidata.org/wiki/Q3241045",
+          "display_name": "Outbreak",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C166957645",
+          "wikidata": "https://www.wikidata.org/wiki/Q23498",
+          "display_name": "Archaeology",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 5,
+      "locations": [
+        {
+          "id": "doi:10.2196/55010",
+          "doi": "https://doi.org/10.2196/55010",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.2196/55010",
+          "pdf_url": "https://www.jmir.org/2023/1/e55010/PDF",
+          "source": {
+            "id": "https://openalex.org/S17147534",
+            "display_name": "Journal of Medical Internet Research",
+            "issn_l": "1438-8871",
+            "issn": [
+              "1438-8871",
+              "1439-4456"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "canadian-journals",
+              "cwts-core",
+              "doaj",
+              "dongbi-b",
+              "doyens",
+              "fnege-4",
+              "jufo-2",
+              "ki-jl-2",
+              "medline",
+              "norway-2",
+              "oarl",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw",
+              "xinrui-top"
+            ],
+            "host_organization": "https://openalex.org/P4310320608",
+            "host_organization_name": "JMIR Publications",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320608"
+            ],
+            "host_organization_lineage_names": [
+              "JMIR Publications"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Medical Internet Research",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "doi:10.2196/preprints.55010",
+          "doi": "https://doi.org/10.2196/preprints.55010",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.2196/preprints.55010",
+          "pdf_url": null,
+          "source": null,
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "posted-content"
+        },
+        {
+          "id": "pmh:oai:pubmedcentral.nih.gov:10746960",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10746960",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2764455111",
+            "display_name": "PubMed Central",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1299303238",
+            "host_organization_name": "National Institutes of Health",
+            "host_organization_lineage": [
+              "https://openalex.org/I1299303238"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "J Med Internet Res",
+          "raw_type": "Text"
+        },
+        {
+          "id": "pmid:38064711",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38064711",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306525036",
+            "display_name": "PubMed",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I1299303238",
+            "host_organization_name": "National Institutes of Health",
+            "host_organization_lineage": [
+              "https://openalex.org/I1299303238"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of medical Internet research",
+          "raw_type": "Published Erratum"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:79a4519f49e34fef9d374ed214a08eb8",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/79a4519f49e34fef9d374ed214a08eb8",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Medical Internet Research, Vol 25, p e55010 (2023)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.2196/55010",
+        "doi": "https://doi.org/10.2196/55010",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2196/55010",
+        "pdf_url": "https://www.jmir.org/2023/1/e55010/PDF",
+        "source": {
+          "id": "https://openalex.org/S17147534",
+          "display_name": "Journal of Medical Internet Research",
+          "issn_l": "1438-8871",
+          "issn": [
+            "1438-8871",
+            "1439-4456"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "canadian-journals",
+            "cwts-core",
+            "doaj",
+            "dongbi-b",
+            "doyens",
+            "fnege-4",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "oarl",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320608",
+          "host_organization_name": "JMIR Publications",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320608"
+          ],
+          "host_organization_lineage_names": [
+            "JMIR Publications"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Medical Internet Research",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3",
+          "score": 0.9476000070571899
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4389476085.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4389476085.grobid-xml"
+      },
+      "referenced_works_count": 1,
+      "referenced_works": [
+        "https://openalex.org/W4379469539"
+      ],
+      "related_works": [
+        "https://openalex.org/W4379469539",
+        "https://openalex.org/W7132988432",
+        "https://openalex.org/W4210576753",
+        "https://openalex.org/W3200195131",
+        "https://openalex.org/W4213109854",
+        "https://openalex.org/W4310263634",
+        "https://openalex.org/W3181218631"
+      ],
+      "abstract_inverted_index": {
+        "[This": [
+          0
+        ],
+        "corrects": [
+          1
+        ],
+        "the": [
+          2
+        ],
+        "article": [
+          3
+        ],
+        "DOI:": [
+          4
+        ],
+        "10.2196/45767.].": [
+          5
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4389476085",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-14T07:07:11.269271",
+      "created_date": "2023-12-09T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W4385194601",
+      "doi": "https://doi.org/10.1016/s0167-8140(23)08450-5",
+      "title": "Radiomics-based prediction of radiosensitivity from preclinical HNSCC histopathology imageS",
+      "display_name": "Radiomics-based prediction of radiosensitivity from preclinical HNSCC histopathology imageS",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-05-01",
+      "publication_date_precision": "month",
+      "ids": {
+        "openalex": "https://openalex.org/W4385194601",
+        "doi": "https://doi.org/10.1016/s0167-8140(23)08450-5"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/s0167-8140(23)08450-5",
+        "doi": "https://doi.org/10.1016/s0167-8140(23)08450-5",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/s0167-8140(23)08450-5",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S144507673",
+          "display_name": "Radiotherapy and Oncology",
+          "issn_l": "0167-8140",
+          "issn": [
+            "0167-8140",
+            "1879-0887"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Radiotherapy and Oncology",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4385194601"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-abstract",
+      "is_traditional": false,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081502356",
+            "display_name": "Soňa Michlíková",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1658-4632",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1658-4632"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S. Michlikova",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054542208",
+            "display_name": "Asier Rabasco Meneghetti",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1508-9410",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1508-9410"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Rabasco Meneghetti",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5061093685",
+            "display_name": "Steffen Löck",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7017-3738",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7017-3738"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S. Lock",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030425945",
+            "display_name": "Artur Yakimovich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2458-4904",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2458-4904"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Yakimovich",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5069476227",
+            "display_name": "Treewut Rassamegevanon",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8193-1103",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8193-1103"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T. Rassamegevanon",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079383491",
+            "display_name": "Cläre von Neubeck",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2955-1626",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2955-1626"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "C. von Neubeck",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036004938",
+            "display_name": "Antje Dietrich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9783-1104",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9783-1104"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Dietrich",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5016648966",
+            "display_name": "Martín Krause",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6264-0674",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6264-0674"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Krause",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 0,
+      "institutions_distinct_count": 0,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3210,
+        "currency": "USD",
+        "value_usd": 3210
+      },
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "182",
+        "issue": null,
+        "first_page": "S593",
+        "last_page": "S593"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12422",
+        "display_name": "Radiomics and Machine Learning in Medical Imaging",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2741",
+          "display_name": "Radiology, Nuclear Medicine and Imaging"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12422",
+          "display_name": "Radiomics and Machine Learning in Medical Imaging",
+          "score": 1.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2741",
+            "display_name": "Radiology, Nuclear Medicine and Imaging"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Medicine"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Health Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10862",
+          "display_name": "AI in cancer detection",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10824",
+          "display_name": "Image Retrieval and Classification Techniques",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/radiomics",
+          "display_name": "radiomics",
+          "score": 0.8930000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/radiosensitivity-prediction",
+          "display_name": "radiosensitivity prediction",
+          "score": 0.968999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/head-and-neck-squamous-cell-carcinoma",
+          "display_name": "head and neck squamous cell carcinoma",
+          "score": 0.9950000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/histopathological-images",
+          "display_name": "histopathological images",
+          "score": 0.9380000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/preclinical-models",
+          "display_name": "preclinical models",
+          "score": 0.640999972820282
+        },
+        {
+          "id": "https://openalex.org/keywords/radiotherapy-response",
+          "display_name": "radiotherapy response",
+          "score": 0.6340000033378601
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C2778559731",
+          "wikidata": "https://www.wikidata.org/wiki/Q23808793",
+          "display_name": "Radiomics",
+          "level": 2,
+          "score": 0.7800787687301636
+        },
+        {
+          "id": "https://openalex.org/C544855455",
+          "wikidata": "https://www.wikidata.org/wiki/Q1070952",
+          "display_name": "Histopathology",
+          "level": 2,
+          "score": 0.5905359387397766
+        },
+        {
+          "id": "https://openalex.org/C71924100",
+          "wikidata": "https://www.wikidata.org/wiki/Q11190",
+          "display_name": "Medicine",
+          "level": 0,
+          "score": 0.568805992603302
+        },
+        {
+          "id": "https://openalex.org/C206684579",
+          "wikidata": "https://www.wikidata.org/wiki/Q4387689",
+          "display_name": "Radiosensitivity",
+          "level": 3,
+          "score": 0.44206202030181885
+        },
+        {
+          "id": "https://openalex.org/C143998085",
+          "wikidata": "https://www.wikidata.org/wiki/Q162555",
+          "display_name": "Oncology",
+          "level": 1,
+          "score": 0.44029417634010315
+        },
+        {
+          "id": "https://openalex.org/C502942594",
+          "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+          "display_name": "Cancer research",
+          "level": 1,
+          "score": 0.3280057907104492
+        },
+        {
+          "id": "https://openalex.org/C126322002",
+          "wikidata": "https://www.wikidata.org/wiki/Q11180",
+          "display_name": "Internal medicine",
+          "level": 1,
+          "score": 0.32217371463775635
+        },
+        {
+          "id": "https://openalex.org/C142724271",
+          "wikidata": "https://www.wikidata.org/wiki/Q7208",
+          "display_name": "Pathology",
+          "level": 1,
+          "score": 0.2653575539588928
+        },
+        {
+          "id": "https://openalex.org/C126838900",
+          "wikidata": "https://www.wikidata.org/wiki/Q77604",
+          "display_name": "Radiology",
+          "level": 1,
+          "score": 0.19254955649375916
+        },
+        {
+          "id": "https://openalex.org/C509974204",
+          "wikidata": "https://www.wikidata.org/wiki/Q180507",
+          "display_name": "Radiation therapy",
+          "level": 2,
+          "score": 0.18184566497802734
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/s0167-8140(23)08450-5",
+          "doi": "https://doi.org/10.1016/s0167-8140(23)08450-5",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/s0167-8140(23)08450-5",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S144507673",
+            "display_name": "Radiotherapy and Oncology",
+            "issn_l": "0167-8140",
+            "issn": [
+              "0167-8140",
+              "1879-0887"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "doyens",
+              "jufo-1",
+              "ki-jl-1",
+              "medline",
+              "norway-1",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw",
+              "xinrui-top"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Radiotherapy and Oncology",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3",
+          "score": 0.8371999859809875
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W4402036843",
+        "https://openalex.org/W2508490586",
+        "https://openalex.org/W2618704233",
+        "https://openalex.org/W2596434786",
+        "https://openalex.org/W7093082523",
+        "https://openalex.org/W2372152564",
+        "https://openalex.org/W4385222593",
+        "https://openalex.org/W3204681327",
+        "https://openalex.org/W7107954015",
+        "https://openalex.org/W3201830597"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385194601",
+      "counts_by_year": [],
+      "updated_date": "2026-11-21T10:27:49.728292",
+      "created_date": "2023-07-25T00:00:00"
+    },
+    {
+      "id": "https://openalex.org/W2985063702",
+      "doi": "https://doi.org/10.7554/elife.40560.021",
+      "title": "Author response: Defining host–pathogen interactions employing an artificial intelligence workflow",
+      "display_name": "Author response: Defining host–pathogen interactions employing an artificial intelligence workflow",
+      "alternate_titles": [],
+      "publication_year": 2018,
+      "publication_date": "2018-12-16",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W2985063702",
+        "doi": "https://doi.org/10.7554/elife.40560.021",
+        "mag": "2985063702"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.7554/elife.40560.021",
+        "doi": "https://doi.org/10.7554/elife.40560.021",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.7554/elife.40560.021",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S1336409049",
+          "display_name": "eLife",
+          "issn_l": "2050-084X",
+          "issn": [
+            "2050-084X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "oarl",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310311710",
+          "host_organization_name": "eLife Sciences Publications Ltd",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311710"
+          ],
+          "host_organization_lineage_names": [
+            "eLife Sciences Publications Ltd"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "peer-review"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2985063702"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "peer-review",
+      "is_traditional": false,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.7554/elife.40560.021",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5038501295",
+            "display_name": "Daniel Fisch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8155-0367",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8155-0367"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel Fisch",
+          "raw_affiliation_strings": [
+            "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8155-0367",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030425945",
+            "display_name": "Artur Yakimovich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2458-4904",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2458-4904"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210093127",
+              "display_name": "MRC Laboratory for Molecular Cell Biology",
+              "ror": "https://ror.org/00fv61j67",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I4210087105",
+                "https://openalex.org/I4210093127",
+                "https://openalex.org/I45129253",
+                "https://openalex.org/I90344618"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I45129253",
+              "display_name": "University College London",
+              "ror": "https://ror.org/02jx3x895",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Artur Yakimovich",
+          "raw_affiliation_strings": [
+            "MRC-Laboratory for Molecular Cell Biology, University College London, London, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2458-4904",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "MRC-Laboratory for Molecular Cell Biology, University College London, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I4210093127",
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5069594586",
+            "display_name": "Barbara Clough",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3235-6170",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3235-6170"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Barbara Clough",
+          "raw_affiliation_strings": [
+            "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3235-6170",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102315793",
+            "display_name": "Joseph D. Wright",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Joseph Wright",
+          "raw_affiliation_strings": [
+            "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060198503",
+            "display_name": "Monique Bunyan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Monique Bunyan",
+          "raw_affiliation_strings": [
+            "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065145095",
+            "display_name": "Michael T. Howell",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0912-0079",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0912-0079"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Howell",
+          "raw_affiliation_strings": [
+            "HTS, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "HTS, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5042993609",
+            "display_name": "Jason Mercer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1466-9541",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1466-9541",
+              "https://orcid.org/0000-0002-9307-2112",
+              "https://orcid.org/0000-0002-5195-7561"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210093127",
+              "display_name": "MRC Laboratory for Molecular Cell Biology",
+              "ror": "https://ror.org/00fv61j67",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I4210087105",
+                "https://openalex.org/I4210093127",
+                "https://openalex.org/I45129253",
+                "https://openalex.org/I90344618"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I45129253",
+              "display_name": "University College London",
+              "ror": "https://ror.org/02jx3x895",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jason Mercer",
+          "raw_affiliation_strings": [
+            "MRC-Laboratory for Molecular Cell Biology, University College London, London, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1466-9541",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "MRC-Laboratory for Molecular Cell Biology, University College London, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I4210093127",
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5068121131",
+            "display_name": "Eva‐Maria Frickel",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9515-3442",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9515-3442"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2801081054",
+              "display_name": "The Francis Crick Institute",
+              "ror": "https://ror.org/04tnbqb63",
+              "country_code": "GB",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Eva Frickel",
+          "raw_affiliation_strings": [
+            "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9515-3442",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Host-Toxoplasma Interaction Laboratory, The Francis Crick Institute, London, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I2801081054"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "apc_list": {
+        "value": 3000,
+        "currency": "USD",
+        "value_usd": 2500
+      },
+      "apc_paid": null,
+      "fwci": null,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": null,
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12576",
+        "display_name": "vaccines and immunoinformatics approaches",
+        "score": 0.47269999980926514,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12576",
+          "display_name": "vaccines and immunoinformatics approaches",
+          "score": 0.47269999980926514,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1312",
+            "display_name": "Molecular Biology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Biochemistry, Genetics and Molecular Biology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10211",
+          "display_name": "Computational Drug Discovery Methods",
+          "score": 0.147599995136261,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3002",
+            "display_name": "Drug Discovery"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/30",
+            "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10887",
+          "display_name": "Bioinformatics and Genomic Networks",
+          "score": 0.03189999982714653,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1312",
+            "display_name": "Molecular Biology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Biochemistry, Genetics and Molecular Biology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/host-pathogen-interaction",
+          "display_name": "host-pathogen interaction",
+          "score": 0.9580000042915344
+        },
+        {
+          "id": "https://openalex.org/keywords/artificial-intelligence",
+          "display_name": "artificial intelligence",
+          "score": 0.9229999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/machine-learning-workflow",
+          "display_name": "machine learning workflow",
+          "score": 0.5789999961853027
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C177212765",
+          "wikidata": "https://www.wikidata.org/wiki/Q627335",
+          "display_name": "Workflow",
+          "level": 2,
+          "score": 0.7695128917694092
+        },
+        {
+          "id": "https://openalex.org/C126831891",
+          "wikidata": "https://www.wikidata.org/wiki/Q221673",
+          "display_name": "Host (biology)",
+          "level": 2,
+          "score": 0.7137921452522278
+        },
+        {
+          "id": "https://openalex.org/C2776460866",
+          "wikidata": "https://www.wikidata.org/wiki/Q170065",
+          "display_name": "Pathogen",
+          "level": 2,
+          "score": 0.5249661803245544
+        },
+        {
+          "id": "https://openalex.org/C70721500",
+          "wikidata": "https://www.wikidata.org/wiki/Q177005",
+          "display_name": "Computational biology",
+          "level": 1,
+          "score": 0.5167009830474854
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.46765679121017456
+        },
+        {
+          "id": "https://openalex.org/C86803240",
+          "wikidata": "https://www.wikidata.org/wiki/Q420",
+          "display_name": "Biology",
+          "level": 0,
+          "score": 0.37865811586380005
+        },
+        {
+          "id": "https://openalex.org/C89423630",
+          "wikidata": "https://www.wikidata.org/wiki/Q7193",
+          "display_name": "Microbiology",
+          "level": 1,
+          "score": 0.1963564157485962
+        },
+        {
+          "id": "https://openalex.org/C54355233",
+          "wikidata": "https://www.wikidata.org/wiki/Q7162",
+          "display_name": "Genetics",
+          "level": 1,
+          "score": 0.19537284970283508
+        },
+        {
+          "id": "https://openalex.org/C77088390",
+          "wikidata": "https://www.wikidata.org/wiki/Q8513",
+          "display_name": "Database",
+          "level": 1,
+          "score": 0.04833182692527771
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.7554/elife.40560.021",
+          "doi": "https://doi.org/10.7554/elife.40560.021",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.7554/elife.40560.021",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S1336409049",
+            "display_name": "eLife",
+            "issn_l": "2050-084X",
+            "issn": [
+              "2050-084X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-a",
+              "jufo-2",
+              "ki-jl-2",
+              "medline",
+              "norway-2",
+              "oarl",
+              "poland-200",
+              "russia-white-list-1",
+              "vabb-shw",
+              "xinrui-top"
+            ],
+            "host_organization": "https://openalex.org/P4310311710",
+            "host_organization_name": "eLife Sciences Publications Ltd",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311710"
+            ],
+            "host_organization_lineage_names": [
+              "eLife Sciences Publications Ltd"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": null,
+          "raw_type": "peer-review"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.7554/elife.40560.021",
+        "doi": "https://doi.org/10.7554/elife.40560.021",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.7554/elife.40560.021",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S1336409049",
+          "display_name": "eLife",
+          "issn_l": "2050-084X",
+          "issn": [
+            "2050-084X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "oarl",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310311710",
+          "host_organization_name": "eLife Sciences Publications Ltd",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311710"
+          ],
+          "host_organization_lineage_names": [
+            "eLife Sciences Publications Ltd"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "peer-review"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 0,
+      "referenced_works": [],
+      "related_works": [
+        "https://openalex.org/W7096341033",
+        "https://openalex.org/W2605153134",
+        "https://openalex.org/W2570452564",
+        "https://openalex.org/W2475965187",
+        "https://openalex.org/W3194924478",
+        "https://openalex.org/W3209390625",
+        "https://openalex.org/W2258283583",
+        "https://openalex.org/W2737983234",
+        "https://openalex.org/W2980565911",
+        "https://openalex.org/W7165029966"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2985063702",
+      "counts_by_year": [],
+      "updated_date": "2026-12-14T07:07:11.269271",
+      "created_date": "2019-11-22T00:00:00"
+    }
+  ]
+}
