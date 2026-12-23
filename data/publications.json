@@ -1,0 +1,682 @@
+[
+  {
+    "title": "Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding",
+    "year": 2026,
+    "authors": "Emile De Bruyn, Moritz Schäffler, J. Schneider, Sebastian Roman Schmidt, Chanwoong Hwang, Aleena Siji, Utkarsh Upadhyay, Stefan Bauer, Alexander H. Schug, Stefan Kesselheim, Artur Yakimovich, Alina Bazarova",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2611.07723",
+    "url": "https://doi.org/10.48550/arxiv.2611.07723",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2611.07723"
+  },
+  {
+    "title": "High-content image-based screening reveals vaccinia virus membrane proteins as potential regulators of LC3 lipidation",
+    "year": 2026,
+    "authors": "Melanie Krause, Artur Yakimovich, Noemi Vágó, Ingo Drexler, Jason Mercer",
+    "venue": "Microbiology Spectrum",
+    "doi": "10.1128/spectrum.01221-26",
+    "url": "https://doi.org/10.1128/spectrum.01221-26",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1128/spectrum.01221-26"
+  },
+  {
+    "title": "Agentic-AI-ready genome-wide poxvirus–host interaction screen refined by a protein language model",
+    "year": 2026,
+    "authors": "Jacob Marcel Anter, Jason Mercer, Artur Yakimovich",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "doi": "10.64898/2026.09.10.750412",
+    "url": "https://doi.org/10.64898/2026.09.10.750412",
+    "type": "preprint",
+    "pdf": "https://www.biorxiv.org/content/biorxiv/early/2026/09/13/2026.09.10.750412.full.pdf"
+  },
+  {
+    "title": "Noise-Robust Conditional Flow Matching: Generating Clean Samples from Noisy Datasets",
+    "year": 2026,
+    "authors": "A Urbanski, Gabriel della Maggiora, Artur Yakimovich",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2608.00064",
+    "url": "https://doi.org/10.48550/arxiv.2608.00064",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2608.00064"
+  },
+  {
+    "title": "Metric-Guided Synthetic Image Data Rendering for Deep Learning compatible with Agentic AI",
+    "year": 2026,
+    "authors": "Martina Radoynova, Samuel Pantze, Trina De, Ulrik Günther, Artur Yakimovich",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2607.12874",
+    "url": "https://doi.org/10.48550/arxiv.2607.12874",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2607.12874"
+  },
+  {
+    "title": "DeepDiffusion: a Physics-Informed Neural Network for Heterogeneous Facilitated 1D Diffusion",
+    "year": 2026,
+    "authors": "Korak Kumar Ray, Benjamin Ambrose, Gabriel della Maggiora, Nicolas de Diego Pinedo, Stefan Bauer, Artur Yakimovich, David Rueda",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "doi": "10.64898/2026.05.27.727946",
+    "url": "https://doi.org/10.64898/2026.05.27.727946",
+    "type": "preprint",
+    "pdf": "https://doi.org/10.64898/2026.05.27.727946"
+  },
+  {
+    "title": "Circulating Neutrophils Exhibit an Altered Immune Response in Chronic LUTS: An Image-Based Deep Learning Analysis",
+    "year": 2026,
+    "authors": "Catherine Cheng Yun Chieng, Alia Khoru Azamira, Natasha Liou, Qingyang Kong, Artur Yakimovich, Rajvinder Khasriya, Harry Horsley",
+    "venue": "International Urogynecology Journal",
+    "doi": "10.1007/s00192-026-06625-4",
+    "url": "https://doi.org/10.1007/s00192-026-06625-4",
+    "type": "journal",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s00192-026-06625-4.pdf"
+  },
+  {
+    "title": "Cryo-SWAN: the Multi-Scale Wavelet-decomposition-inspired Autoencoder Network for molecular density representation of molecular volumes",
+    "year": 2026,
+    "authors": "Rui Li, Artsemi M. Yushkevich, Mikhail Kudryashev, Artur Yakimovich",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2603.03342",
+    "url": "https://doi.org/10.48550/arxiv.2603.03342",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2603.03342"
+  },
+  {
+    "title": "Data Resource Profile: Prostate cancer data from Clinical Practice Research Datalink linked hospital records, mortality data and cancer registry standardized to the Observational Medical Outcomes Partnership common data model (CPRD-PCa-OMOP)",
+    "year": 2026,
+    "authors": "Eng Hooi Tan, Danielle Newby, Daniel Prieto‐Alhambra, Mandickel Kamtengeni, Antonella Delmestri, James MO N'Dow, Emma Jane Smith, Ellen Moyse, Carla Bezuidenhout, Torsten Gerriet Blum, Peter-Paul Michiel Willemse, Philip A Cornford, Maurice Schlief, Alberto Briganti, Susan Evans Axelsson, Vasileios I. Sakalis, Anders Bjartell, Monique Roobol, Katharina Beyer, Lionne D. F. Venderbos, Sebastiaan Remmers, Giorgio Gandaglia, Raoul Boomsma, Carolina Testa, Charles Auffray, Jie Shen, Nareen Katta, Steven MacLennan, Sara MacLennan, Valerie Speirs, Yilin Xu, Imran Omar, Demi McDonald, Kelly Gray, Lesley Anderson, Charlotte Murray, Dianne Brown, Abdelali (Ali) Majdi, Carl Steinbeißer, Christoph Kowalski, Mart Kals, Nora Tabea Sibert, Juan Gomez Rivas, Martina Faticoni, Greta Matteuzzi, Stéphane Lejeune, Louise Jones, Daan Nieboer, Javier Téllez, Guido Juckeland, Sandra Maymo Garrido, Daniel Kotik, Tobias Vu, Artur Yakimovich, Torsten Bauer, Jens Kollmeier, Roberto Galán, Ruben Villoria, Tobias Sjöblom, Chatarina Larsson, Ivaylo Stoimenov, Daniel Prieto‐Alhambra, Sara Khalid, Enric Bousoño Borrull, Laura Tur Giménez, Mahkameh Mafi, Soralys Hernandez, Alvaro Morandeira Galban, Nathaly Thiel, Nikolaus P. Forgo, Antoni Napieralski, Martina Wimmer, Katharina Haimbuchner, Saskia Kaltenbrunner, Syed Shah, Kseniia Guliaeva, Torsten Gerriet Blum, Rebecca C. Rancourt, Michael Bussmann, Kevin Joubel, Talita Duarte‐Salles, Anna Palomar Cros, Nadia Harbeck, Julian Koch, Irene Lopez, Julia M. Kasprzak, Giuseppe Curigliano, Sindhu Bhaarrati Naidu, Beatrice Taurelli Salimbeni, Zoe Soo, Amyn Bhamani, Emanuela Ferraro, Mario Campone, Jean‐Sébastien Frenel, Carmen Criscitiello, François Bocquet, Marion Laloue, Bérengère Denoël, Marie Moisy, Julien Berry",
+    "venue": "International Journal of Epidemiology",
+    "doi": "10.1093/ije/dyag016",
+    "url": "https://doi.org/10.1093/ije/dyag016",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1093/ije/dyag016"
+  },
+  {
+    "title": "Roadmap on deep learning for microscopy",
+    "year": 2026,
+    "authors": "Giovanni Volpe, Carolina Wählby, Lei Tian, Michael Hecht, Artur Yakimovich, Kristina Monakhova, Laura Waller, Ivo F. Sbalzarini, Christopher A. Metzler, Mingyang Xie, Kevin Zhang, Isaac C. D. Lenton, Halina H. Rubinsztein-Dunlop, Daniel Brunner, Bijie Bai, Aydogan Özcan, Daniel Sundås Midtvedt, Hao Wang, Tongyu Li, Nataša Sladoje, Joakim Lindblad, Jason T. Smith, Marien Ochoa, Margarida Barroso, Xavier Intes, Tong Qiu, Li-Yu Yu, Sixian You, Yongtao Liu, Maxim A Ziatdinov, Sergei V. Kalinin, Arlo Sheridan, Uri Manor, Elias Nehme, Ofri Goldenberg, Yoav Shechtman, Henrik Klein Moberg, Christoph Langhammer, Barbora Špačková, Saga Helgadóttir, Benjamin Midtvedt, Aykut Argun, Tobias Thalheim, Frank Cichos, Stefano Bo, Lars Hubatsch, Jesús D. Pineda, Carlo Manzo, Harshith Bachimanchi, Erik Selander, Antoni Homs-Corbera, Martin Fränzl, Kevin d. Haan, Yair Rivenson, Zofia Korczak, Caroline Beck Adiels, Mite Mijalkov, Dániel Veréb, Yu-Wei Chang, Joana Brás Pereira, Damian J. Matuszewski, Gustaf Kylberg, Ida‐Maria Sintorn, Juan Carlos Caicedo, Beth A. Cimini, Muyinatu A. Lediju Bell, Bruno M. Saraiva, Guillaume Jacquemet, Ricardo Henriques, Wei Ouyang, Trang H. Le, Estibaliz Gómez‐de‐Mariscal, Daniel Sage, Arrate Muñoz‐Barrutia, Ebba Josefson Lindqvist, Johanna Bergman",
+    "venue": "Journal of Physics: Photonics",
+    "doi": "10.1088/2515-7647/ae0fd1",
+    "url": "https://doi.org/10.1088/2515-7647/ae0fd1",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1088/2515-7647/ae0fd1"
+  },
+  {
+    "title": "DeBCR: a sparsity-efficient framework for image enhancement through a deep-learning-based solution to inverse problems",
+    "year": 2026,
+    "authors": "Rui Li, Artsemi M. Yushkevich, Xiaofeng Chu, Mikhail Kudryashev, Artur Yakimovich",
+    "venue": "Communications Engineering",
+    "doi": "10.1038/s44172-025-00582-4",
+    "url": "https://doi.org/10.1038/s44172-025-00582-4",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s44172-025-00582-4_reference.pdf"
+  },
+  {
+    "title": "PyPlaque is an open-source python package for phenotypic analysis of virus plaque assays",
+    "year": 2025,
+    "authors": "Trina De, Vardan Andriasyan, Artur Yakimovich",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-025-20075-w",
+    "url": "https://doi.org/10.1038/s41598-025-20075-w",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41598-025-20075-w.pdf"
+  },
+  {
+    "title": "Regularized Gradient Statistics Improve Generative Deep Learning Models of Super Resolution Microscopy",
+    "year": 2025,
+    "authors": "Meri Abgaryan, Xinning Cui, Nandu Gopan, Gabriel della Maggiora, Artur Yakimovich, Ivo F. Sbalzarini",
+    "venue": "Small Methods",
+    "doi": "10.1002/smtd.202401900",
+    "url": "https://doi.org/10.1002/smtd.202401900",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1002/smtd.202401900"
+  },
+  {
+    "title": "A Benchmark for Virus Infection Reporter Virtual Staining in Fluorescence and Brightfield Microscopy",
+    "year": 2025,
+    "authors": "Maria Wyrzykowska, Gabriel della Maggiora, Nikita Deshpande, Ashkan Mokarian, Artur Yakimovich",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-025-05194-3",
+    "url": "https://doi.org/10.1038/s41597-025-05194-3",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-025-05194-3.pdf"
+  },
+  {
+    "title": "A digital photography dataset for Vaccinia Virus plaque quantification using Deep Learning",
+    "year": 2025,
+    "authors": "Trina De, Subasini Thangamani, A Urbanski, Artur Yakimovich",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-025-05030-8",
+    "url": "https://doi.org/10.1038/s41597-025-05030-8",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-025-05030-8.pdf"
+  },
+  {
+    "title": "Single-shot Star-convex Polygon-based Instance Segmentation for Spatially-correlated Biomedical Objects",
+    "year": 2025,
+    "authors": "Trina De, Adrian Urbanski, Artur Yakimovich",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2504.12078",
+    "url": "https://doi.org/10.48550/arxiv.2504.12078",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2504.12078"
+  },
+  {
+    "title": "Single Exposure Quantitative Phase Imaging with a Conventional Microscope Using Diffusion Models",
+    "year": 2025,
+    "authors": "Gabriel della Maggiora, Luis Alberto Croquevielle, Harry Horsley, Thomas Heinis, Artur Yakimovich",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "doi": "10.1609/aaai.v39i3.32271",
+    "url": "https://doi.org/10.1609/aaai.v39i3.32271",
+    "type": "conference",
+    "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/32271/34426"
+  },
+  {
+    "title": "Artificial Intelligence Methods in Infection Biology Research",
+    "year": 2025,
+    "authors": "Jacob Marcel Anter, Artur Yakimovich",
+    "venue": "Methods in molecular biology",
+    "doi": "10.1007/978-1-0716-4326-6_15",
+    "url": "https://doi.org/10.1007/978-1-0716-4326-6_15",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "Microscopy image reconstruction with physics-informed denoising diffusion probabilistic model",
+    "year": 2024,
+    "authors": "Rui Li, Gabriel della Maggiora, Vardan Andriasyan, Anthony Petkidis, Artsemi M. Yushkevich, Nikita Deshpande, Mikhail Kudryashev, Artur Yakimovich",
+    "venue": "Communications Engineering",
+    "doi": "10.1038/s44172-024-00331-z",
+    "url": "https://doi.org/10.1038/s44172-024-00331-z",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s44172-024-00331-z.pdf"
+  },
+  {
+    "title": "Heterogeneity of tumor biophysical properties and their potential role as prognostic markers",
+    "year": 2024,
+    "authors": "Anja Madleine Markl, Daniel Nieder, Diana Isabel Sandoval Bojórquez, Anna Verena Taubenberger, Jean‐François Berret, Artur Yakimovich, Eduardo Sergio Oliveros Mata, Larysa Baraban, Anna Dubrovska",
+    "venue": "Cancer Heterogeneity and Plasticity",
+    "doi": "10.47248/chp2401020011",
+    "url": "https://doi.org/10.47248/chp2401020011",
+    "type": "journal",
+    "pdf": "https://pivotscipub.com/chp/1/2/0011/pdf"
+  },
+  {
+    "title": "Solving the Inverse Problem of Microscopy Deconvolution with a Residual Beylkin-Coifman-Rokhlin Neural Network",
+    "year": 2024,
+    "authors": "Rui Li, Mikhail Kudryashev, Artur Yakimovich",
+    "venue": "Lecture notes in computer science",
+    "doi": "10.1007/978-3-031-73226-3_22",
+    "url": "https://doi.org/10.1007/978-3-031-73226-3_22",
+    "type": "conference",
+    "pdf": "https://arxiv.org/pdf/2407.03239"
+  },
+  {
+    "title": "Trends in incidence, prevalence, and survival of breast cancer in the United Kingdom from 2000 to 2021",
+    "year": 2024,
+    "authors": "Nicola L. Barclay, Edward Burn, Antonella Delmestri, Talita Duarte‐Salles, Asieh Golozar, Wai Yi Man, Eng Hooi Tan, Ilona Tietzova, James N’Dow, Wim P.J. Witjes, Emma Jane Smith, Carla Bezuidenhout, Sarah Collen, Karin Plass, Torsten Gerriet Blum, Angelika Borkowetz, Peter-Paul Michiel Willemse, Philip A Cornford, Saeed Dabestani, Maurice Schlief, Juan Gómez Rivas, Anders Bjartell, M. Roobol, Katharina Beyer, Lionne D. F. Venderbos, Sebastiaan Remmers, Daan Nieboer, Raoul Boomsma, Bertrand De Meulder, Charles Auffray, Nesrine Taibi, Ayman Hijazy, Albert Saporta, Johann Pellet, Imran Omar, Lesley Ann Anderson, Steven MacLennan, Sara Jane MacLennan, Valerie Speirs, Solveiga Žibaitė, Moragh Boyle, Charlotte Murray, Dianne Brown, Demi McDonald, Andres Metspalu, Jaak Vilo, Raivo Kolde, Sulev Reisberg, Elena Sügis, Marek Oja, Telver Objärtel, Alberto Briganti, Giorgio Gandaglia, Martina Faticoni, Greta Matteuzzi, Claude Chelala, Louise Jones, Maryam Abdollahyan, Emanuela Gadaleta, Guido Juckeland, Michael Bußmann, Daniel Kotik, Artur Yakimovich, Torsten Thomas Bauer, Jens Kollmeier, Jessica Werchan, Torsten Gerriet Blum, Rebecca C. Rancourt, Tobias Sjöblom, Chatarina Larsson, Arvid Widenlou Nordmark, Daniel Prieto‐Alhambra, Sara Khalid, Edward Burn, Antonella Delmestri, Mahkameh Mafi, Danielle Newby, Cheryl Tan, Nikolaus P. Forgo, Antoni Napieralski, Martina Wimmer, Katharina Haimbuchner, Saskia Kaltenbrunner, K. Hartl, Kseniia Guliaeva, Giuseppe Curigliano, Carmen Criscitiello, Stefania Morganti, Chiara Corti, Elena Dal Zotto, Nadia Harbeck, Julian Koch, Neal Navani, Sam M. Janes, Amyn Bhamani, Stéphane Lejeune, Mario Campone, Jean‐Sébastien Frenel, Kevin Joubel, François Bocquet",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-024-69006-1",
+    "url": "https://doi.org/10.1038/s41598-024-69006-1",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41598-024-69006-1.pdf"
+  },
+  {
+    "title": "Conditional Variational Diffusion Models",
+    "year": 2024,
+    "authors": "Gabriel della Maggiora, Luis Alberto Croquevielle, Nikita Deshpande, Harry Horsley, Thomas Heinis, Artur Yakimovich",
+    "venue": "International Conference on Learning Representations",
+    "doi": "10.48550/arxiv.2312.02246",
+    "url": "https://doi.org/10.48550/arxiv.2312.02246",
+    "type": "conference",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/52493d82db00e73abb2858a5a5f28717-Paper-Conference.pdf"
+  },
+  {
+    "title": "Vaccinia virus subverts xenophagy through phosphorylation and nuclear targeting of p62",
+    "year": 2024,
+    "authors": "Melanie Krause, Jerzy Samolej, Artur Yakimovich, János Kriston-Vizi, Moona Huttunen, Samuel J Lara Reyna, Eva‐Maria Frickel, Jason Mercer",
+    "venue": "The Journal of Cell Biology",
+    "doi": "10.1083/jcb.202104129",
+    "url": "https://doi.org/10.1083/jcb.202104129",
+    "type": "journal",
+    "pdf": "https://rupress.org/jcb/article-pdf/223/6/e202104129/1927890/jcb_202104129.pdf"
+  },
+  {
+    "title": "Deep learning predicts tumor radiosensitivity from H&E images of HNSCC xenograft models",
+    "year": 2024,
+    "authors": "Cylia Ouadah, Soňa Michlíková, Alex Zwanenburg, Artur Yakimovich, Nathalie Borgeaud, Lydia Koi, Safayat Mahmud Khan, María José Besso, Ina Kurth, Antje Dietrich, Mechthild Krause, Steffen Löck",
+    "venue": "Radiotherapy and Oncology",
+    "doi": "10.1016/s0167-8140(24)01059-4",
+    "url": "https://doi.org/10.1016/s0167-8140(24)01059-4",
+    "type": "journal",
+    "pdf": ""
+  },
+  {
+    "title": "A deep learning dataset for sample preparation artefacts detection in multispectral high-content microscopy",
+    "year": 2024,
+    "authors": "Vaibhav Sharma, Artur Yakimovich",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-024-03064-y",
+    "url": "https://doi.org/10.1038/s41597-024-03064-y",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-024-03064-y.pdf"
+  },
+  {
+    "title": "Bisbenzimide compounds inhibit the replication of prototype and pandemic potential poxviruses",
+    "year": 2024,
+    "authors": "Jerzy Samolej, Diogo Corrêa Mendonça, Nicole Upfold, Marion J. McElwee, Mariann Landsberger, Artur Yakimovich, Arvind H. Patel, Blair L. Strang, Jason Mercer",
+    "venue": "Microbiology Spectrum",
+    "doi": "10.1128/spectrum.04072-23",
+    "url": "https://doi.org/10.1128/spectrum.04072-23",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1128/spectrum.04072-23"
+  },
+  {
+    "title": "Toward the novel AI tasks in infection biology",
+    "year": 2024,
+    "authors": "Artur Yakimovich",
+    "venue": "mSphere",
+    "doi": "10.1128/msphere.00591-23",
+    "url": "https://doi.org/10.1128/msphere.00591-23",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1128/msphere.00591-23"
+  },
+  {
+    "title": "A clinical microscopy dataset to develop a deep learning diagnostic test for urinary tract infection",
+    "year": 2024,
+    "authors": "Natasha Liou, Trina De, A Urbanski, Catherine Cheng Yun Chieng, Qingyang Kong, Anna Louise David, Rajvinder Khasriya, Artur Yakimovich, Harry Horsley",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-024-02975-0",
+    "url": "https://doi.org/10.1038/s41597-024-02975-0",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-024-02975-0.pdf"
+  },
+  {
+    "title": "Phenotype-preserving metric design for high-content image reconstruction by generative inpainting",
+    "year": 2023,
+    "authors": "Vaibhav Sharma, Artur Yakimovich",
+    "venue": "Emerging Topics in Artificial Intelligence (ETAI)",
+    "doi": "10.1117/12.2676835",
+    "url": "https://doi.org/10.1117/12.2676835",
+    "type": "conference",
+    "pdf": "https://arxiv.org/pdf/2307.14436"
+  },
+  {
+    "title": "Using Social Media to Help Understand Patient-Reported Health Outcomes of Post–COVID-19 Condition: Natural Language Processing Approach",
+    "year": 2023,
+    "authors": "Elham Dolatabadi, Diana Moyano, Michael Bales, Sofija S. Spasojevic, Rohan V Bhambhoria, Junaid A. Bhatti, Shyamolima Debnath, Nicholas Hoell, Xin Li, Celine Leng, Sasha Nanda, Jad Saab, Esmat Sahak, Fanny Sie, Sara Uppal, Nirma Khatri Vadlamudi, Antoaneta Vladimirova, Artur Yakimovich, Xiaoxue Yang, Sedef Akinli Koçak, Angela M. Cheung",
+    "venue": "Journal of Medical Internet Research",
+    "doi": "10.2196/45767",
+    "url": "https://doi.org/10.2196/45767",
+    "type": "journal",
+    "pdf": "https://www.jmir.org/2023/1/e45767/PDF"
+  },
+  {
+    "title": "A weak-labelling and deep learning approach for in-focus object segmentation in 3D widefield microscopy",
+    "year": 2023,
+    "authors": "Rui Li, Mikhail Kudryashev, Artur Yakimovich",
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-023-38490-2",
+    "url": "https://doi.org/10.1038/s41598-023-38490-2",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41598-023-38490-2.pdf"
+  },
+  {
+    "title": "Towards Providing Clinical Insights on Long Covid from Twitter Data",
+    "year": 2022,
+    "authors": "Rohan V Bhambhoria, Jad Saab, Sara Uppal, Xin Shane Li, Artur Yakimovich, Junaid A. Bhatti, Nirma Khatri Valdamudi, Diana Moyano, Michael Bales, Elham Dolatabadi, Sedef Akinli Koçak",
+    "venue": "Studies in computational intelligence",
+    "doi": "10.1007/978-3-031-14771-5_19",
+    "url": "https://doi.org/10.1007/978-3-031-14771-5_19",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "AI and the Infectious Medicine of COVID-19",
+    "year": 2022,
+    "authors": "Vardan Andriasyan, Anthony Petkidis, Artur Yakimovich",
+    "venue": "Springer eBooks",
+    "doi": "10.1007/978-3-031-08506-2_6",
+    "url": "https://doi.org/10.1007/978-3-031-08506-2_6",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "High-content, arrayed compound screens with rhinovirus, influenza A virus and herpes simplex virus infections",
+    "year": 2022,
+    "authors": "Dominik Olszewski, Fanny Georgi, Luca Murer, Vardan Andriasyan, Fabien Kuttler, Anthony Petkidis, Robert Witte, Artur Yakimovich, Lucy Fischer, Alina Rozanova, Yohei Yamauchi, Gerardo Turcatti, Urs F. Greber",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-022-01733-4",
+    "url": "https://doi.org/10.1038/s41597-022-01733-4",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-022-01733-4.pdf"
+  },
+  {
+    "title": "Open-Source Biomedical Image Analysis Models: A Meta-Analysis and Continuous Survey",
+    "year": 2022,
+    "authors": "Rui Li, Vaibhav Sharma, Subasini Thangamani, Artur Yakimovich",
+    "venue": "Frontiers in Bioinformatics",
+    "doi": "10.3389/fbinf.2022.912809",
+    "url": "https://doi.org/10.3389/fbinf.2022.912809",
+    "type": "journal",
+    "pdf": "https://www.frontiersin.org/articles/10.3389/fbinf.2022.912809/pdf"
+  },
+  {
+    "title": "A tandem segmentation-classification approach for the localization of morphological predictors of C. elegans lifespan and motility",
+    "year": 2022,
+    "authors": "Evgeniy R. Galimov, Artur Yakimovich",
+    "venue": "Aging",
+    "doi": "10.18632/aging.203916",
+    "url": "https://doi.org/10.18632/aging.203916",
+    "type": "journal",
+    "pdf": "https://www.aging-us.com/article/203916/pdf"
+  },
+  {
+    "title": "Sequencing meets machine learning to fight emerging pathogens: A preview",
+    "year": 2022,
+    "authors": "Artur Yakimovich",
+    "venue": "Patterns",
+    "doi": "10.1016/j.patter.2022.100448",
+    "url": "https://doi.org/10.1016/j.patter.2022.100448",
+    "type": "journal",
+    "pdf": "https://www.cell.com/article/S2666389922000216/pdf"
+  },
+  {
+    "title": "Machine Learning Methodologies To Study Molecular Interactions",
+    "year": 2022,
+    "authors": "Elif Ozkirimli, Tunca Doğan, Arzucan Özgür, Artur Yakimovich",
+    "venue": "Frontiers research topics",
+    "doi": "10.3389/978-2-88974-121-2",
+    "url": "https://doi.org/10.3389/978-2-88974-121-2",
+    "type": "book",
+    "pdf": ""
+  },
+  {
+    "title": "Editorial: Machine Learning Methodologies to Study Molecular Interactions",
+    "year": 2021,
+    "authors": "Artur Yakimovich, Arzucan Özgür, Tunca Doğan, Elif Özkırımlı",
+    "venue": "Frontiers in Molecular Biosciences",
+    "doi": "10.3389/fmolb.2021.806474",
+    "url": "https://doi.org/10.3389/fmolb.2021.806474",
+    "type": "journal",
+    "pdf": "https://www.frontiersin.org/articles/10.3389/fmolb.2021.806474/pdf"
+  },
+  {
+    "title": "Labels in a haystack: Approaches beyond supervised learning in biomedical applications",
+    "year": 2021,
+    "authors": "Artur Yakimovich, Anaël Beaugnon, Yi Huang, Elif Özkırımlı",
+    "venue": "Patterns",
+    "doi": "10.1016/j.patter.2021.100383",
+    "url": "https://doi.org/10.1016/j.patter.2021.100383",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1016/j.patter.2021.100383"
+  },
+  {
+    "title": "Artificial Intelligence in Infection Biology",
+    "year": 2021,
+    "authors": "Artur Yakimovich",
+    "venue": "Springer eBooks",
+    "doi": "10.1007/978-3-030-58080-3_105-1",
+    "url": "https://doi.org/10.1007/978-3-030-58080-3_105-1",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "Machine Learning and Artificial Intelligence for the Prediction of Host–Pathogen Interactions: A Viral Case",
+    "year": 2021,
+    "authors": "Artur Yakimovich",
+    "venue": "Infection and Drug Resistance",
+    "doi": "10.2147/idr.s292743",
+    "url": "https://doi.org/10.2147/idr.s292743",
+    "type": "journal",
+    "pdf": "https://www.dovepress.com/getfile.php?fileID=72815"
+  },
+  {
+    "title": "Vaccinia virus hijacks ESCRT-mediated multivesicular body formation for virus egress",
+    "year": 2021,
+    "authors": "Moona Huttunen, Jerzy Samolej, Robert J Evans, Artur Yakimovich, Ian J. White, János Kriston-Vizi, Juan Martin‐Serrano, Wesley I. Sundquist, Eva‐Maria Frickel, Jason Mercer",
+    "venue": "Life Science Alliance",
+    "doi": "10.26508/lsa.202000910",
+    "url": "https://doi.org/10.26508/lsa.202000910",
+    "type": "journal",
+    "pdf": "https://www.life-science-alliance.org/content/lsa/4/8/e202000910.full.pdf"
+  },
+  {
+    "title": "Microscopy deep learning predicts virus infections and reveals mechanics of lytic-infected cells",
+    "year": 2021,
+    "authors": "Vardan Andriasyan, Artur Yakimovich, Anthony Petkidis, Fanny Georgi, Robert Witte, Daniel Püntener, Urs F. Greber",
+    "venue": "iScience",
+    "doi": "10.1016/j.isci.2021.102543",
+    "url": "https://doi.org/10.1016/j.isci.2021.102543",
+    "type": "journal",
+    "pdf": "https://www.cell.com/article/S2589004221005113/pdf"
+  },
+  {
+    "title": "Mimicry Embedding Facilitates Advanced Neural Network Training for Image-Based Pathogen Detection",
+    "year": 2020,
+    "authors": "Artur Yakimovich, Moona Huttunen, Jerzy Samolej, Barbara Clough, Nagisa Yoshida, Serge Mostowy, Eva‐Maria Frickel, Jason Mercer",
+    "venue": "mSphere",
+    "doi": "10.1128/msphere.00836-20",
+    "url": "https://doi.org/10.1128/msphere.00836-20",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1128/msphere.00836-20"
+  },
+  {
+    "title": "A high-content image-based drug screen of clinical compounds against cell transmission of adenovirus",
+    "year": 2020,
+    "authors": "Fanny Georgi, Fabien Kuttler, Luca Murer, Vardan Andriasyan, Robert Witte, Artur Yakimovich, Gerardo Turcatti, Urs F. Greber",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-020-00604-0",
+    "url": "https://doi.org/10.1038/s41597-020-00604-0",
+    "type": "journal",
+    "pdf": "https://www.nature.com/articles/s41597-020-00604-0.pdf"
+  },
+  {
+    "title": "The zebrafish as a novel model for the in vivo study of Toxoplasma gondii replication and interaction with macrophages",
+    "year": 2020,
+    "authors": "Nagisa Yoshida, Marie‐Charlotte Domart, Christopher J. Peddie, Artur Yakimovich, Maria J. Mazon-Moya, Thomas A. Hawkins, Lucy M. Collinson, Jason Mercer, Eva‐Maria Frickel, Serge Mostowy",
+    "venue": "Disease Models & Mechanisms",
+    "doi": "10.1242/dmm.043091",
+    "url": "https://doi.org/10.1242/dmm.043091",
+    "type": "journal",
+    "pdf": "https://journals.biologists.com/dmm/article-pdf/13/7/dmm043091/2090725/dmm043091.pdf"
+  },
+  {
+    "title": "The FDA-Approved Drug Nelfinavir Inhibits Lytic Cell-Free but Not Cell-Associated Nonlytic Transmission of Human Adenovirus",
+    "year": 2020,
+    "authors": "Fanny Georgi, Vardan Andriasyan, Robert Witte, Luca Murer, Silvio Hemmi, Lisa X Yu, Melanie Grove, Nicole Meili, Fabien Kuttler, Artur Yakimovich, Gerardo Turcatti, Urs F. Greber",
+    "venue": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.01002-20",
+    "url": "https://doi.org/10.1128/aac.01002-20",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1128/aac.01002-20"
+  },
+  {
+    "title": "Image-Based Quantitation of Host Cell–Toxoplasma gondii Interplay Using HRMAn: A Host Response to Microbe Analysis Pipeline",
+    "year": 2019,
+    "authors": "Daniel Fisch, Artur Yakimovich, Barbara Clough, Jason Mercer, Eva‐Maria Frickel",
+    "venue": "Methods in molecular biology",
+    "doi": "10.1007/978-1-4939-9857-9_21",
+    "url": "https://doi.org/10.1007/978-1-4939-9857-9_21",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "Click Chemistry-Based Labeling of Poxvirus Genomes",
+    "year": 2019,
+    "authors": "Harriet G. W. Mok, Artur Yakimovich",
+    "venue": "Methods in molecular biology",
+    "doi": "10.1007/978-1-4939-9593-6_13",
+    "url": "https://doi.org/10.1007/978-1-4939-9593-6_13",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "High-Content Analyses of Vaccinia Plaque Formation",
+    "year": 2019,
+    "authors": "Artur Yakimovich, Jason Mercer",
+    "venue": "Methods in molecular biology",
+    "doi": "10.1007/978-1-4939-9593-6_15",
+    "url": "https://doi.org/10.1007/978-1-4939-9593-6_15",
+    "type": "book-chapter",
+    "pdf": ""
+  },
+  {
+    "title": "mSphere of Influence: the Rise of Artificial Intelligence in Infection Biology",
+    "year": 2019,
+    "authors": "Artur Yakimovich",
+    "venue": "mSphere",
+    "doi": "10.1128/msphere.00315-19",
+    "url": "https://doi.org/10.1128/msphere.00315-19",
+    "type": "journal",
+    "pdf": "https://msphere.asm.org/content/msph/4/3/e00315-19.full.pdf"
+  },
+  {
+    "title": "Defining host–pathogen interactions employing an artificial intelligence workflow",
+    "year": 2019,
+    "authors": "Daniel Fisch, Artur Yakimovich, Barbara Clough, Joseph D. Wright, Monique Bunyan, Michael T. Howell, Jason Mercer, Eva‐Maria Frickel",
+    "venue": "eLife",
+    "doi": "10.7554/elife.40560",
+    "url": "https://doi.org/10.7554/elife.40560",
+    "type": "journal",
+    "pdf": "https://doi.org/10.7554/elife.40560"
+  },
+  {
+    "title": "Label-Free Digital Holo-tomographic Microscopy Reveals Virus-Induced Cytopathic Effects in Live Cells",
+    "year": 2018,
+    "authors": "Artur Yakimovich, Robert Witte, Vardan Andriasyan, Fanny Georgi, Urs F. Greber",
+    "venue": "mSphere",
+    "doi": "10.1128/mspheredirect.00599-18",
+    "url": "https://doi.org/10.1128/mspheredirect.00599-18",
+    "type": "journal",
+    "pdf": "https://msphere.asm.org/content/msph/3/6/e00599-18.full.pdf"
+  },
+  {
+    "title": "Vaccinia virus hijacks EGFR signalling to enhance virus spread through rapid and directed infected cell motility",
+    "year": 2018,
+    "authors": "Corina Beerli, Artur Yakimovich, Samuel Kilcher, Glennys V. Reynoso, Gotthold Fläschner, Daniel J. Müller, Heather D. Hickman, Jason Mercer",
+    "venue": "Nature Microbiology",
+    "doi": "10.1038/s41564-018-0288-2",
+    "url": "https://doi.org/10.1038/s41564-018-0288-2",
+    "type": "journal",
+    "pdf": "https://research.birmingham.ac.uk/en/publications/363faf79-4c08-4f53-9f80-0db9d956090e"
+  },
+  {
+    "title": "Concepts in Light Microscopy of Viruses",
+    "year": 2018,
+    "authors": "Robert Witte, Vardan Andriasyan, Fanny Georgi, Artur Yakimovich, Urs F. Greber",
+    "venue": "Viruses",
+    "doi": "10.3390/v10040202",
+    "url": "https://doi.org/10.3390/v10040202",
+    "type": "journal",
+    "pdf": "https://www.mdpi.com/1999-4915/10/4/202/pdf?version=1525349018"
+  },
+  {
+    "title": "Imaging, Tracking and Computational Analyses of Virus Entry and Egress with the Cytoskeleton",
+    "year": 2018,
+    "authors": "I-Hsuan Wang, Christoph J. Burckhardt, Artur Yakimovich, Urs F. Greber",
+    "venue": "Viruses",
+    "doi": "10.3390/v10040166",
+    "url": "https://doi.org/10.3390/v10040166",
+    "type": "journal",
+    "pdf": "https://doi.org/10.3390/v10040166"
+  },
+  {
+    "title": "Inhibition of Poxvirus Gene Expression and Genome Replication by Bisbenzimide Derivatives",
+    "year": 2017,
+    "authors": "Artur Yakimovich, Moona Huttunen, Benno Zehnder, Lesley J. Coulter, Victoria Gould, Christoph Schneider, Manfred A. Kopf, Colin J. McInnes, Urs F. Greber, Jason Mercer",
+    "venue": "Journal of Virology",
+    "doi": "10.1128/jvi.00838-17",
+    "url": "https://doi.org/10.1128/jvi.00838-17",
+    "type": "journal",
+    "pdf": "https://jvi.asm.org/content/jvi/91/18/e00838-17.full.pdf"
+  },
+  {
+    "title": "Cell Cycle-Dependent Expression of Adeno-Associated Virus 2 (AAV2) Rep in Coinfections with Herpes Simplex Virus 1 (HSV-1) Gives Rise to a Mosaic of Cells Replicating either AAV2 or HSV-1",
+    "year": 2017,
+    "authors": "Francesca Daniela Franzoso, Michael Seyffert, Rebecca Vogel, Artur Yakimovich, Bruna de Andrade Pereira, Anita Felicitas Meier, Sereina O. Sutter, Kurt Tobler, Bernd Vogt, Urs F. Greber, Hildegard Büning, Mathias Ackermann, Cornel Fraefel",
+    "venue": "Journal of Virology",
+    "doi": "10.1128/jvi.00357-17",
+    "url": "https://doi.org/10.1128/jvi.00357-17",
+    "type": "journal",
+    "pdf": "https://jvi.asm.org/content/jvi/91/15/e00357-17.full.pdf"
+  },
+  {
+    "title": "The nuclear export factor CRM1 controls juxta-nuclear microtubule-dependent virus transport",
+    "year": 2017,
+    "authors": "I-Hsuan Wang, Christoph J. Burckhardt, Artur Yakimovich, Matthias K. Morf, Urs F. Greber",
+    "venue": "Journal of Cell Science",
+    "doi": "10.1242/jcs.203794",
+    "url": "https://doi.org/10.1242/jcs.203794",
+    "type": "journal",
+    "pdf": "https://jcs.biologists.org/content/joces/130/13/2185.full.pdf"
+  },
+  {
+    "title": "MatlabCompat.jl: helping Julia understand Your Matlab/Octave Code",
+    "year": 2017,
+    "authors": "Vardan Andriasyan, Yauhen Yakimovich, Artur Yakimovich",
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.1701.02220",
+    "url": "https://doi.org/10.48550/arxiv.1701.02220",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/1701.02220"
+  },
+  {
+    "title": "RNA interference screen reveals differential effects of host cell factors on transduction by Adeno-Associated Virus 2 (AAV2) vectors",
+    "year": 2017,
+    "authors": "Francesca Daniela Franzoso, Artur Yakimovich, Kurt Tobler, A. Man, Rebecca Vogel, Urs F. Greber, Mathias Ackermann, Cornel Fraefel",
+    "venue": "Journal of Comparative Pathology",
+    "doi": "10.1016/j.jcpa.2016.11.002",
+    "url": "https://doi.org/10.1016/j.jcpa.2016.11.002",
+    "type": "journal",
+    "pdf": ""
+  },
+  {
+    "title": "Infectio: a Generic Framework for Computational Simulation of Virus Transmission between Cells",
+    "year": 2016,
+    "authors": "Artur Yakimovich, Yauhen Yakimovich, Michael Schmid, Jason Mercer, Ivo F. Sbalzarini, Urs F. Greber",
+    "venue": "mSphere",
+    "doi": "10.1128/msphere.00078-15",
+    "url": "https://doi.org/10.1128/msphere.00078-15",
+    "type": "journal",
+    "pdf": "https://msphere.asm.org/content/msph/1/1/e00078-15.full.pdf"
+  },
+  {
+    "title": "Plaque2.0—A High-Throughput Analysis Framework to Score Virus-Cell Transmission and Clonal Cell Expansion",
+    "year": 2015,
+    "authors": "Artur Yakimovich, Vardan Andriasyan, Robert Witte, I-Hsuan Wang, Vibhu Ranjan Prasad, Maarit Suomalainen, Urs F. Greber",
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0138760",
+    "url": "https://doi.org/10.1371/journal.pone.0138760",
+    "type": "journal",
+    "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0138760&type=printable"
+  },
+  {
+    "title": "Simultaneous analysis of large-scale RNAi screens for pathogen entry",
+    "year": 2014,
+    "authors": "Pauli Rämö, Anna Drewek, Cécile Arrieumerlou, Niko Beerenwinkel, Houchaima Ben‐Tekaya, Bettina Cardel, Alain Casanova, Raquel Conde-Álvarez, Pascale Cossart, Gábor Csúcs, Simone Eicher, Mario Emmenlauer, Urs F. Greber, Wolf‐Dietrich Hardt, Ari Helenius, Christoph Kasper, Andreas Martin Kaufmann, Saskia Kreibich, Andreas Kühbacher, Peter Z. Kunszt, Shyan Huey Low, Jason Mercer, Daria Mudrak, Simone Muntwiler, Lucas Pelkmans, Javier Pizarro‐Cerdá, Michael Podvinec, Eva Pujadas, Bernd Rinn, Vincent Rouilly, Fabian Schmich, Juliane Siebourg‐Polster, Berend Snijder, Michael Stebler, Gabriel Studer, Ewa Szczurek, Matthias C. Truttmann, Christian von Mering, Andreas Vonderheit, Artur Yakimovich, Peter Bühlmann, Christoph Dehio",
+    "venue": "BMC Genomics",
+    "doi": "10.1186/1471-2164-15-1162",
+    "url": "https://doi.org/10.1186/1471-2164-15-1162",
+    "type": "journal",
+    "pdf": "https://bmcgenomics.biomedcentral.com/counter/pdf/10.1186/1471-2164-15-1162"
+  },
+  {
+    "title": "Chemical Induction of Unfolded Protein Response Enhances Cancer Cell Killing through Lytic Virus Infection",
+    "year": 2014,
+    "authors": "Vibhu Ranjan Prasad, Maarit Suomalainen, Mirjam Pennauer, Artur Yakimovich, Vardan Andriasyan, Silvio Hemmi, Urs F. Greber",
+    "venue": "Journal of Virology",
+    "doi": "10.1128/jvi.02156-14",
+    "url": "https://doi.org/10.1128/jvi.02156-14",
+    "type": "journal",
+    "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4249087/pdf/zjv13086.pdf"
+  },
+  {
+    "title": "Cell-Free Transmission of Human Adenovirus by Passive Mass Transfer in Cell Culture Simulated in a Computer Model",
+    "year": 2012,
+    "authors": "Artur Yakimovich, Heidi Gumpert, Christoph J. Burckhardt, Verena A. Lütschg, Andreas Jurgeit, Ivo F. Sbalzarini, Urs F. Greber",
+    "venue": "Journal of Virology",
+    "doi": "10.1128/jvi.01102-12",
+    "url": "https://doi.org/10.1128/jvi.01102-12",
+    "type": "journal",
+    "pdf": "http://europepmc.org/articles/PMC3446567"
+  }
+]

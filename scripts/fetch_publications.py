@@ -256,44 +256,139 @@ def sort_works(works: list[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def write_category_json(
-    path: Path,
-    category: str,
-    works: list[dict[str, Any]],
-    author_id: str,
-    orcid: str | None,
-    updated_at: str,
-) -> bool:
-    """Write an OpenAlex-formatted category JSON file if its results changed.
+def detect_duplicate_titles(
+    buckets: dict[str, list[dict[str, Any]]],
+    categories: tuple[str, ...] = ("peer_reviewed", "preprints", "other"),
+) -> list[dict[str, Any]]:
+    """Flag works sharing an identical normalized title across core categories."""
+    by_title: dict[str, list[dict[str, str]]] = {}
+    for cat in categories:
+        for work in buckets.get(cat) or []:
+            title = work.get("title") or ""
+            norm = re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+            if not norm:
+                continue
+            by_title.setdefault(norm, []).append(
+                {
+                    "id": normalize_openalex_id(work.get("id", "")),
+                    "category": cat,
+                    "type": work.get("type") or "",
+                    "year": str(work.get("publication_year") or ""),
+                    "title": title,
+                }
+            )
+    return [
+        {"title": items[0]["title"], "works": items}
+        for items in by_title.values()
+        if len(items) > 1
+    ]
 
-    Returns True if the file was created or modified.
-    """
-    sorted_works = sort_works(works)
 
+def format_work_for_target_schema(work: dict[str, Any], category: str) -> dict[str, Any]:
+    """Convert an OpenAlex work object into the target 8-field publication schema."""
+    title = (work.get("title") or "").strip()
+    year = int(work.get("publication_year") or 0)
+
+    author_names: list[str] = []
+    for authorship in work.get("authorships") or []:
+        name = (
+            ((authorship.get("author") or {}).get("display_name"))
+            or authorship.get("raw_author_name")
+            or ""
+        ).strip()
+        if name:
+            author_names.append(name)
+    authors = ", ".join(author_names)
+
+    primary_loc = work.get("primary_location") or {}
+    venue = ((primary_loc.get("source") or {}).get("display_name") or "").strip()
+    if not venue:
+        for loc in work.get("locations") or []:
+            cand = ((loc or {}).get("source") or {}).get("display_name") or ""
+            if cand.strip():
+                venue = cand.strip()
+                break
+
+    raw_doi = work.get("doi") or ""
+    doi = normalize_doi(raw_doi) if raw_doi else ""
+
+    if doi:
+        url = f"https://doi.org/{doi}"
+    else:
+        url = (
+            primary_loc.get("landing_page_url")
+            or ((work.get("best_oa_location") or {}).get("landing_page_url"))
+            or work.get("id")
+            or ""
+        )
+
+    best_oa = work.get("best_oa_location") or {}
+    pdf = (
+        best_oa.get("pdf_url")
+        or primary_loc.get("pdf_url")
+        or ((work.get("open_access") or {}).get("oa_url"))
+        or ""
+    )
+
+    oa_type = (work.get("type") or "").lower()
+    src_type = ((primary_loc.get("source") or {}).get("type") or "").lower()
+    if category == "peer_reviewed":
+        if oa_type == "conference-paper" or src_type == "conference":
+            item_type = "conference"
+        elif oa_type == "book-chapter":
+            item_type = "book-chapter"
+        elif oa_type == "book":
+            item_type = "book"
+        else:
+            item_type = "journal"
+    elif category == "preprints":
+        item_type = "preprint"
+    elif category == "datasets":
+        item_type = "dataset"
+    elif category == "code_releases":
+        item_type = "software"
+    else:
+        item_type = oa_type or "other"
+
+    return {
+        "title": title,
+        "year": year,
+        "authors": authors,
+        "venue": venue,
+        "doi": doi,
+        "url": url,
+        "type": item_type,
+        "pdf": pdf,
+    }
+
+
+def write_json_array_if_changed(path: Path, payload: list[dict[str, Any]]) -> bool:
+    """Write a JSON array file only if its contents changed."""
     if path.is_file():
         try:
             existing = json.loads(path.read_text(encoding="utf-8"))
-            if existing.get("results") == sorted_works:
+            if existing == payload:
                 return False
         except json.JSONDecodeError:
             pass
 
-    payload = {
-        "meta": {
-            "count": len(sorted_works),
-            "category": category,
-            "author_id": f"https://openalex.org/{author_id}",
-            "orcid": f"https://orcid.org/{orcid}" if orcid else None,
-            "updated_at": updated_at,
-        },
-        "results": sorted_works,
-    }
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
     return True
+
+
+def write_category_json(
+    path: Path,
+    category: str,
+    works: list[dict[str, Any]],
+) -> bool:
+    """Write a category JSON array matching the target 8-field schema if changed."""
+    sorted_works = sort_works(works)
+    payload = [format_work_for_target_schema(w, category) for w in sorted_works]
+    return write_json_array_if_changed(path, payload)
 
 
 def main() -> int:
@@ -370,8 +465,28 @@ def main() -> int:
 
     for cat in categories:
         out_path = output_dir / f"{cat}.json"
-        if write_category_json(out_path, cat, buckets[cat], author_id, orcid, checked_at):
+        if write_category_json(out_path, cat, buckets[cat]):
             changed_files.append(str(out_path.relative_to(REPO_ROOT)))
+
+    # Joint JSON combining peer-reviewed papers and preprints
+    joint_tagged = [
+        (w, "peer_reviewed") for w in buckets.get("peer_reviewed", [])
+    ] + [
+        (w, "preprints") for w in buckets.get("preprints", [])
+    ]
+    joint_tagged.sort(
+        key=lambda item: (
+            item[0].get("publication_date") or f"{item[0].get('publication_year') or 0:04d}-00-00",
+            item[0].get("id") or "",
+        ),
+        reverse=True,
+    )
+    joint_payload = [
+        format_work_for_target_schema(work, cat) for work, cat in joint_tagged
+    ]
+    joint_path = output_dir / "publications.json"
+    if write_json_array_if_changed(joint_path, joint_payload):
+        changed_files.append(str(joint_path.relative_to(REPO_ROOT)))
 
     summary_path = output_dir / "summary.json"
     previous_updated_at: str | None = None
@@ -384,12 +499,14 @@ def main() -> int:
             previous_updated_at = None
 
     data_updated_at = checked_at if (changed_files or not previous_updated_at) else previous_updated_at
+    duplicate_warnings = detect_duplicate_titles(buckets)
     summary_counts = {cat: len(buckets[cat]) for cat in categories}
     summary_payload = {
         "author_id": f"https://openalex.org/{author_id}",
         "orcid": f"https://orcid.org/{orcid}" if orcid else None,
         "total_works": sum(summary_counts.values()),
         "counts_by_category": summary_counts,
+        "duplicate_title_warnings": duplicate_warnings,
         "updated_at": data_updated_at,
         "last_checked_at": checked_at,
     }
@@ -439,6 +556,13 @@ def main() -> int:
         lines.append("**Updated files:** " + ", ".join(f"`{f}`" for f in changed_files))
     else:
         lines.append("**No publication changes detected.**")
+
+    if duplicate_warnings:
+        lines.append("")
+        lines.append(f"**Duplicate title warnings ({len(duplicate_warnings)}):**")
+        for dup in duplicate_warnings:
+            ids = ", ".join(f"`{w['id']}` ({w['category']})" for w in dup["works"])
+            lines.append(f"- {dup['title']}: {ids}")
 
     report = "\n".join(lines) + "\n"
     print(report)

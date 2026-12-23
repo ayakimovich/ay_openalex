@@ -6,6 +6,15 @@ author:
   # Set to true to also query works by ORCID in addition to openalex_id
   include_orcid: false
 
+# Automated weekly check for split/duplicate OpenAlex author profiles
+duplicate_profile_check:
+  enabled: true
+  search_name: "Artur Yakimovich"
+  required_name_tokens: ["artur", "yakimovich"]
+  auto_curate: true
+  # Author IDs to ignore if a different researcher shares the exact same name
+  ignore_author_ids: []
+
 # Output directory for OpenAlex-formatted category JSON files
 output_dir: data
 
