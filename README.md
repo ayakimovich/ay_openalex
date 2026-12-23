@@ -5,7 +5,7 @@ Automated weekly pipeline that fetches publications from [OpenAlex](https://open
 ## Sync Status
 
 <!-- sync-status:start -->
-- **Last checked:** `2026-12-22T15:55:27Z`
+- **Last checked:** `2026-12-23T09:02:38Z`
 - **Last data update:** `2026-12-22T15:51:20Z`
 - **Total works:** 104 (`peer_reviewed`: 60, `preprints`: 8, `datasets`: 28, `code_releases`: 4, `other`: 4)
 <!-- sync-status:end -->
